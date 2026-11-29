@@ -7,7 +7,7 @@
 using namespace geode::prelude;
 
 #include <Geode/modify/PauseLayer.hpp>
-class $modify(BPBPauseLayer, PauseLayer) {
+class $modify(NoclipPauseLayer, PauseLayer) {
     void customSetup() {
         PauseLayer::customSetup();
 
@@ -22,10 +22,10 @@ class $modify(BPBPauseLayer, PauseLayer) {
         auto openKeyframes = CCMenuItemSpriteExtra::create(
             spr,
             this,
-            menu_selector(BPBPauseLayer::onButton)
+            menu_selector(NoclipPauseLayer::onButton)
         );
 
-        auto menu = this->getChildByID("right-button-menu");
+        auto menu = this->m_mainLayer->getChildByID("right-button-menu");
         menu->addChild(openKeyframes);
         openKeyframes->setID("openKeyframes"_spr);
         menu->updateLayout();

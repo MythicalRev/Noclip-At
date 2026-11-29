@@ -33,7 +33,7 @@ public:
 
         percentInput = TextInput::create(60, "%");
 
-        percentInput->setTextAlign(TextInputAlign::Left);
+        percentInput->setAlignment(Label::Alignment::Left);
         percentInput->setString(geode::utils::numToString<float>(percent));
         percentInput->setAnchorPoint(ccp(0,0.5f));
         percentInput->setScale(0.8f);

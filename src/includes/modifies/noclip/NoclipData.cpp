@@ -4,7 +4,7 @@
 #include <Geode/Geode.hpp>
 
 #include <Geode/binding/GJGameLevel.hpp>
-#include <cvolton.level-id-api/include/EditorIDs.hpp>
+#include <cvolton.level-id-api/EditorIDs.hpp>
 
 using namespace geode::prelude;
 
